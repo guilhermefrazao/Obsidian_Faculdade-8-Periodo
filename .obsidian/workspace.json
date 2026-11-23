@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Semana - 9"
             }
+          },
+          {
+            "id": "41746666c16645f2",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Notas de Lançamento 1.15.1"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -200,7 +213,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5917d6323e52b0b8",
+  "active": "41746666c16645f2",
   "lastOpenFiles": [
     "Residência em IA/Semana - 8.md",
     "Residência em IA/Semana - 9.md",
