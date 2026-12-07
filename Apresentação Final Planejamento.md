@@ -1,5 +1,5 @@
 
-**Semana - 1**:
+**Semana - 1**: Exploração do tema nas conferências, cheguei ao meu tema, Mapeamento de Aprendizado por reforço com um mapa do que eu estudei
 
 **Semana - 2 e 3**:
 
