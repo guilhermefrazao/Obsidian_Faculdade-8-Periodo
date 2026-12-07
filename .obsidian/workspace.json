@@ -61,7 +61,8 @@
               "title": "Desenho Apresentação"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -242,10 +243,10 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "555efa17c5b7f321",
+  "active": "6c58c6c176121dc4",
   "lastOpenFiles": [
-    "Desenho Apresentação.md",
     "Apresentação Final Planejamento.md",
+    "Desenho Apresentação.md",
     "Residência em IA/Semana - 1.md",
     "Residência em IA/Semana - 9.md",
     "Pasted image 20261207175936.png",
