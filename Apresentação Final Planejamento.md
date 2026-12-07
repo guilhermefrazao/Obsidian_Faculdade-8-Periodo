@@ -17,6 +17,9 @@
 1. Estudo sobre Generalização, como redes aprendem sobre os dados.
 
 **Semana 7 e 8**: 
-1. Es
+1. Estudo sobre Explicabilidade em RL verificando como entender a relação entre entradas e saídas.
+2. Mudança de RL para Redes Neurais no geral.
 
 **Semana 9 e 10**:
+1. Artigo encontrado, sobre o que fala, e explicação dos artigos fundamentais lidos para base e Não-Supervisionado. 
+2. Foco somente no artigo e resultados para conseguir iterpretar em imagens e dados tabulares.
