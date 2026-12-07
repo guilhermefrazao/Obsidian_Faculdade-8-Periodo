@@ -1,5 +1,5 @@
 
-**Semana - 1**: Exploração do tema nas conferências, cheguei ao meu tema, Mapeamento de Aprendizado por reforço com um mapa do que eu estudei
+**Semana - 1**: Exploração do tema nas conferências, cheguei ao meu tema, Precisava estudar sobre tipos de aprendizado em Redes Neurais e sobre Redes Neurais, comecei com Aprendizado por reforço. 
 
 **Semana - 2 e 3**:
 
