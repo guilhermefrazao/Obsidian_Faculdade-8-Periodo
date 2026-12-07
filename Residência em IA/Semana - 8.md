@@ -77,3 +77,24 @@ Primeiro precisamos ter uma rede neural treinada e o dataset utilizado como trei
 Depois de calcularmos as contribuições verificamos por Câmada, quais neurônios dentro de uma determinada câmada contribuíram positivamente para o input e quais contribuíram de forma negativa, filtramos para os que contribuiram positivamente e utilizamos essas contribuições para treinar um **Sparse Autoencoders** para conseguir gerar **Clusters de neurônios (modos)** que são comumente ativados e contribuem para o resultado correlacionando com determinados digitos e imagens, além de correlacionar com o peso que cada neurônio tem no modo que eles são ativados. 
 
 Com isso, esse artigo me entrega a contribuição local e global de neurônios para o output da minha rede neural. Mas para conseguir melhorar a minha análise preciso entender também o que cada um dos neurônios está visualizando. 
+
+# Interpretabilidade
+
+Testando o código de interpretabilidade do CODEC.
+
+# Perguntas
+
+1. O ".to(device)" envia variáveis que foram carregadas na CPU para a GPU?
+2. Esse for "for i in (2, 4):
+
+model.linear_relu_stack[i].register_forward_hook(lambda m, inp, out, i=i: acts.**setitem**(i, out))" Significa que nas câmadas 1 e 3 da minha rede neural vou capturar a saída da RELU dentro do acts? Me dê um exemplo?
+
+3. Nessa linha de código nos escolhemos um batch de 128 do meu dtaset de treino e enviamos da cpu para GPU? "for idx in torch.randperm(len(Xtr), device=device).split(128):"
+4. Porque utilizamos o ; para separar os elementos dentro do código e porque precisamos passar o otimizador no zero_grad, antes de rodar o step? "opt.zero_grad(); loss.backward(); opt.step()"
+5. Tem alguma função que permite realizar o treinamento utilizando uma classe nn do pytorch de maneira mais simples, passando batch_size, otimizador e outros parâmetros como valores iniciais.
+6. Precisamos passar torch.no_grad() para que o que for acessado e calculado nessas linhas não entre no calculo da loss do backprop? with torch.no_grad():. Mas como determinamos o que não vai ser calculado no gradiente?
+7. Para fazer o print dos valores calculador pela rede precisamos enviar eles de volta para a cpu? Porque logits.softmax(1)[0].cpu().numpy().round(3)
+
+## Contexto ## Ainda não compreeendi o que está sendo proposto pelo artigo de forma 100% clara, para isso, vou precisar de um código que me permita visualizar melhor os resultados em imagens,1 - Primeiro
+
+isolando a contribuição de cada neurônio, em que devemos mostrar para a câmada análisada uma imagem da MLP passada como input e deixar os neurônios que contribuem negativamente como vermelhos e os que contribuem positivamente como azul (cada um com seu valor), isso deve ser feito em outro arquivo visualize.py e deve ser importado e executar depois de rodar o sae. 2 - Depois preciso de uma imagem parecida com o valor de T (contribuições positivas neurônios azuis e negativos -> 0, cinzas). 3 - Mostar de forma visual o que é u modo, acessar as primeiras 5 imagens e 5 modos de loadings para visualização. 4 - Visualização do peso dos neurônios com a mesma visualização da rede neural atribuindo os pesos aos neurônios esperados em 5 modos diferentes. Utilize como base para desenhar a rede neural
