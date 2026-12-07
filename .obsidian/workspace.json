@@ -53,18 +53,15 @@
             "id": "6c58c6c176121dc4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "Residência em IA/Semana - 10.md",
-                "mode": "source",
-                "source": false
+                "file": "Desenho Apresentação.md"
               },
-              "icon": "lucide-file",
-              "title": "Semana - 10"
+              "icon": "excalidraw-icon",
+              "title": "Desenho Apresentação"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -245,10 +242,11 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "c02e6cfe666e85c4",
+  "active": "555efa17c5b7f321",
   "lastOpenFiles": [
-    "Apresentação Final Planejamento.md",
     "Desenho Apresentação.md",
+    "Apresentação Final Planejamento.md",
+    "Residência em IA/Semana - 1.md",
     "Residência em IA/Semana - 9.md",
     "Pasted image 20261207175936.png",
     "Pasted image 20261207175925.png",
@@ -266,7 +264,6 @@
     "Residência em IA/Semana - 3.md",
     "Residência em IA/Semana - 2.md",
     "Pasted image 20261207131435.png",
-    "Residência em IA/Semana - 1.md",
     "Residência em IA/Guia gerado pelo Claude RL (Semana 1).md",
     "().md",
     "Residência em IA/Semana - 1.md.tmp.25408.e595a9e83966",
